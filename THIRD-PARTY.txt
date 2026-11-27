@@ -1,0 +1,14 @@
+Pitch Notes application source is available under the MIT License.
+The Windows bundle includes the GPL-3.0-only PyQt6 runtime. The combined
+distribution is under GPL-3.0. See LICENSE.txt, GPL-3.0.txt and QT-LICENSE.txt.
+
+Pitch Notes source and packaging scripts:
+https://github.com/pitchiluxe/Pitch-Notes/releases/tag/v1.1.0
+PyQt6 6.10.1 source:
+https://pypi.org/project/PyQt6/6.10.1/#files
+PyQt6-sip 13.10.3 source:
+https://pypi.org/project/PyQt6-sip/13.10.3/#files
+Qt 6.10.1 source:
+https://download.qt.io/archive/qt/6.10/6.10.1/single/
+PyInstaller 6.17.0 source:
+https://pypi.org/project/pyinstaller/6.17.0/#files
