@@ -1,0 +1,7 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "node -e \"const fs = require('node:fs'); fs.mkdirSync('public/assets', { recursive: true }); for (const path of ['index.html', 'style.css', 'assets/pitch-notes-desktop.png']) fs.copyFileSync(path, 'public/' + path);\"",
+  "outputDirectory": "public"
+}
